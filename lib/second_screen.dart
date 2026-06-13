@@ -1,13 +1,13 @@
 import 'package:flutter/material.dart';
 
-class FirstScreen extends StatefulWidget {
-  const FirstScreen({super.key});
+class SecondScreen extends StatefulWidget {
+  const SecondScreen({super.key});
 
   @override
-  State<FirstScreen> createState() => _FirstScreenState();
+  State<SecondScreen> createState() => _SecondScreenState();
 }
 
-class _FirstScreenState extends State<FirstScreen> {
+class _SecondScreenState extends State<SecondScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
